@@ -3,7 +3,7 @@
 
 int main(int argc, const char *argv[]) {
   if (argc != 2) {
-    std::cout << "usage: ./viewer path\n";
+    std::cout << "Usage: ./main path\n";
     return 1;
   }
 
