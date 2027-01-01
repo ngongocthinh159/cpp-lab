@@ -5,15 +5,12 @@
 #include <sys/types.h>
 #include <dirent.h>
 #include <string>
-#include <cstring>
 #include "DirectoryViewer.h"
 
 namespace Viewer {
   void DirectoryViewer::print_dir() {
     std::string path(dir_path);
     std::cout << std::format("{}/\n", path);
-    bool done_depth[max_depth + 1];
-    memset(done_depth, 0, sizeof done_depth);
     done_depth[0] = 1;
     print_dir_recur(path, 1, done_depth);
   }
